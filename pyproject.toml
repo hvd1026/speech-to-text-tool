@@ -1,0 +1,22 @@
+[project]
+name = "tool-spt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "av>=18.1.0",
+    "customtkinter>=6.0.0",
+    "fastapi>=0.143.3",
+    "huggingface-hub>=2.2.0",
+    "numpy>=2.4.6",
+    "pillow>=13.0.0",
+    "pyinstaller>=6.22.3",
+    "python-multipart>=0.0.32",
+    "sherpa-onnx>=1.13.8",
+    "sherpa-onnx-core>=1.13.8",
+    "soundfile>=0.14.0",
+    "sv-ttk>=2.6.1",
+    "tkintermodernthemes>=1.10.5",
+    "uvicorn>=0.54.0",
+]
